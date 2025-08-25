@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "package.json",
+      "src": "video_portifolio/package.json",
       "use": "@vercel/static-build",
-      "config": { "distDir": "dist" }
+      "config": { "distDir": "video_portifolio/dist" }
     }
   ],
-  "installCommand": "npm install --include=dev",
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist",
+  "installCommand": "cd video_portifolio && npm install --include=dev",
+  "buildCommand": "cd video_portifolio && npm run build",
+  "outputDirectory": "video_portifolio/dist",
   "rewrites": [
     { "source": "/(.*)", "destination": "/" }
   ]
